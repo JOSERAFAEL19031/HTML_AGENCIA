@@ -1,0 +1,130 @@
+:root {
+  /* 🔹 Cambia esta línea con la URL de tu imagen en GitHub */
+  --bg-url: url('https://estadiosfc.com/wp-content/uploads/2021/01/Estadio-Akron-Vista-Aerea-2.jpg');
+
+  --black: #0b0b0b;
+  --dark: #141414;
+  --gray: #9ea3a8;
+  --light: #f6f6f6;
+  --accent: #e6e6e6;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), var(--bg-url) no-repeat center center fixed;
+  background-size: cover;
+  color: var(--light);
+  min-height: 100vh;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+form {
+  background: rgba(0, 0, 0, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  width: 350px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  margin-top: 10px;
+  color: var(--accent);
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-top: 4px;
+  background: #1e1e1e;
+  color: white;
+}
+
+button {
+  margin-top: 15px;
+  background: #333;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #555;
+}
+
+.player-list {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 15px;
+  overflow-y: auto;
+  max-height: 600px;
+}
+
+.player-card {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.player-info {
+  flex: 1;
+}
+
+.player-info h3 {
+  margin: 0;
+  color: white;
+}
+
+.player-info p {
+  margin: 4px 0;
+  color: var(--gray);
+  font-size: 14px;
+}
+
+.actions button {
+  background: #222;
+  color: white;
+  border: 1px solid #555;
+  padding: 6px 8px;
+  border-radius: 4px;
+  margin-right: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.actions button:hover {
+  background: #444;
+}

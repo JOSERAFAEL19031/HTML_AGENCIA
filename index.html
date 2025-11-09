@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K7 Football Agencia - Registro de Jugadores</title>
+
+  <!-- Vincular CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>K7 FOOTBALL AGENCIA ⚽</h1>
+  <p>Registro de jugadores - Sistema moderno y funcional</p>
+
+  <div class="container">
+    <!-- Formulario -->
+    <form id="playerForm">
+      <label>ID del jugador:</label>
+      <input type="text" id="idJugador" required>
+
+      <label>Nombre completo:</label>
+      <input type="text" id="name" required>
+
+      <label>Equipo actual:</label>
+      <input type="text" id="club" required>
+
+      <label>Estatus actual:</label>
+      <select id="status">
+        <option>Activo</option>
+        <option>Lesionado</option>
+        <option>Libre</option>
+        <option>Retirado</option>
+      </select>
+
+      <label>Edad:</label>
+      <input type="number" id="age" required min="10" max="50">
+
+      <button type="submit">Registrar jugador</button>
+    </form>
+
+    <!-- Lista de jugadores -->
+    <div class="player-list" id="playerList">
+      <h3>Jugadores registrados</h3>
+      <div id="players"></div>
+    </div>
+  </div>
+
+  <!-- Vincular JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
+
